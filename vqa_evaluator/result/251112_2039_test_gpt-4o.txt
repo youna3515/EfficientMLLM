@@ -1,0 +1,47 @@
+[
+  {
+    "category": "test",
+    "id": "000000006723",
+    "image_path": "/nas3/EfficientMLLM/data/MME_Benchmark/test/000000006723.jpg",
+    "complexity": 55,
+    "globalness": 70,
+    "complexity_rationale": "The scene shows a street with multiple buildings, vehicles, and some greenery. There are distinct elements like the road, sidewalk, and buildings, but they are not highly detailed or interacting in complex ways.",
+    "globalness_rationale": "The query requires identifying specific buildings based on color, which involves understanding the main elements in the scene but not the entire environment or narrative."
+  },
+  {
+    "category": "test",
+    "id": "000000008277",
+    "image_path": "/nas3/EfficientMLLM/data/MME_Benchmark/test/000000008277.jpg",
+    "complexity": 30,
+    "globalness": 60,
+    "complexity_rationale": "The image shows a simple scene with a white plate, a black container with food, and a fork. The background is plain, and there are no complex interactions or textures.",
+    "globalness_rationale": "The query focuses on identifying the presence of specific colored plates, which involves recognizing the main objects in the image. This requires understanding the central elements but not the entire scene."
+  },
+  {
+    "category": "test",
+    "id": "000000012120",
+    "image_path": "/nas3/EfficientMLLM/data/MME_Benchmark/test/000000012120.jpg",
+    "complexity": 60,
+    "globalness": 80,
+    "complexity_rationale": "The image shows a tennis match with players, a net, and an audience. The scene has moderate depth and texture, with some background elements like the audience and advertisements, but the focus is on the court and players.",
+    "globalness_rationale": "The query focuses on identifying the color of the court, which requires understanding the main subject of the image. The task involves recognizing the court's color, which is central to the scene."
+  },
+  {
+    "category": "test",
+    "id": "000000014831",
+    "image_path": "/nas3/EfficientMLLM/data/MME_Benchmark/test/000000014831.jpg",
+    "complexity": 20,
+    "globalness": 40,
+    "complexity_rationale": "The image shows a close-up of a brown and white fur pattern, likely from an animal, with a textured background. The scene is simple with minimal elements.",
+    "globalness_rationale": "The query focuses on identifying the presence of specific colored animals, which involves recognizing the fur pattern and colors in the image."
+  },
+  {
+    "category": "test",
+    "id": "000000028993",
+    "image_path": "/nas3/EfficientMLLM/data/MME_Benchmark/test/000000028993.jpg",
+    "complexity": 60,
+    "globalness": 40,
+    "complexity_rationale": "The image shows a street scene with several yellow poles in the foreground and a detailed building in the background. The scene has moderate depth and texture, with clear subjects and some background details.",
+    "globalness_rationale": "The query focuses on identifying the color of specific objects (poles) in the image, which requires understanding the main elements but not the entire scene. It involves recognizing specific features rather than the overall environment."
+  }
+]

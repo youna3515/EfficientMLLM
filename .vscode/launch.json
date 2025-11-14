@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "evaluate_vqa_qwen", // (또는 사용 중인 다른 이름)
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "python": "/nas3/yuna/tools/anaconda3/envs/eval_vqa/bin/python",
+            "justMyCode": false
+        }
+    ]
+}
